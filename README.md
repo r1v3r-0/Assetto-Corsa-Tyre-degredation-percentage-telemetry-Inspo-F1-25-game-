@@ -2,11 +2,11 @@
 a small lua app that shows colour coded tyres and theyre percentage of degradation, so you know a good time to change tyres, just like the f1-25 game.
 
 Colours range from fresher tyres (bright green) down to completely worn tyres (deep red):
-> Bright Green
-> Yellow
-> Orange
-> Lighter Red
-> Deep red
+- Bright Green
+- Yellow
+- Orange
+- Lighter Red
+- Deep red
 -------------------
 - Percentages start from fresh tyres at 100% to burst at 0%
 

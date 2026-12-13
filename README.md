@@ -10,4 +10,4 @@ Colours range from fresher tyres (bright green) down to completely worn tyres (d
 -------------------
 - Percentages start from fresh tyres at 100% to burst at 0%
 
-NOTES: other changes will come soon to make the tyres look more natural rather than the rough rectangles im using currently, along with smoother colour transitions, and key info like temps, etc. 
+NOTES: other changes will come soon to make the tyres look more natural rather than the rough rectangles i'm using currently, along with smoother colour transitions, and key info like temps, etc. 
